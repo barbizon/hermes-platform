@@ -1,0 +1,22 @@
+# Go
+backend/bin/
+*.exe
+*.test
+*.out
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+backend/.idea/
+
+# OS
+.DS_Store
+
+# Local state — not part of the repo. Lives at ~/Documents/hermes-platform/
+# but ignore it here too in case anyone symlinks it in.
+hermes-platform-data/
